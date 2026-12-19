@@ -15,25 +15,31 @@ Dernière version : **[Releases › Latest](https://github.com/Daishuru/tacet-re
 
 | Système | Fichier |
 |---|---|
-| macOS Apple Silicon (M1 et suivants) | `Tacet_x.y.z_aarch64.dmg` |
-| macOS Intel | `Tacet_x.y.z_x64.dmg` |
+| macOS Apple Silicon (M1 et suivants) | `Tacet_x.y.z_aarch64.pkg` (recommandé) ou `Tacet_x.y.z_aarch64.dmg` |
+| macOS Intel | `Tacet_x.y.z_x64.pkg` (recommandé) ou `Tacet_x.y.z_x64.dmg` |
 | Windows 10 / 11 | `Tacet_x.y.z_x64-setup.exe` |
 
 ## Prérequis
 
 - **DaVinci Resolve Studio** (le scripting externe n'existe pas dans la version gratuite).
 - Dans Resolve : *Préférences › Système › Général › External scripting using* → **Local**.
+- **macOS 12** minimum ; **macOS 14.2 ou plus récent** pour YouTube et les navigateurs.
 
 ## Installer sur macOS
 
-1. Ouvrez le `.dmg` et glissez Tacet dans **Applications**.
-2. À la première ouverture, macOS affiche un avertissement : l'application n'est pas encore
-   notarisée par Apple. Allez dans *Réglages Système › Confidentialité et sécurité*, tout en bas,
-   et cliquez sur **Ouvrir quand même** (ou faites clic droit sur Tacet › Ouvrir › Ouvrir).
-3. Tacet apparaît dans la **barre des menus** (pas dans le Dock). Sa fenêtre « Premiers pas »
-   guide pour les deux autorisations à accorder :
+1. Ouvrez le `.pkg`.
+2. macOS le bloque (« Apple n'a pas pu vérifier… ») : allez dans *Réglages Système ›
+   Confidentialité et sécurité*, tout en bas, cliquez sur **Ouvrir quand même**, puis relancez le
+   `.pkg`.
+3. **Continuer › Installer** : Tacet est copié dans Applications et se lance tout seul.
+4. Tacet apparaît dans la **barre des menus**. Sa fenêtre « Premiers pas » guide pour les deux
+   autorisations à accorder :
    - **Automatisation › Spotify** : demandée à la première lecture avec Spotify ouvert.
    - **Accessibilité** : pour YouTube et tout ce qui n'est pas Spotify / Apple Music.
+
+**Avec le `.dmg`** : ouvrez-le et glissez Tacet dans **Applications**. À la première ouverture,
+même manipulation pour Gatekeeper : *Réglages Système › Confidentialité et sécurité*, tout en bas,
+**Ouvrir quand même** (ou clic droit sur Tacet › Ouvrir › Ouvrir).
 
 ## Installer sur Windows
 
@@ -46,7 +52,8 @@ Dernière version : **[Releases › Latest](https://github.com/Daishuru/tacet-re
 
 Tacet vérifie les nouvelles versions au lancement puis toutes les 6 heures, et propose de les
 installer en un clic. Vous pouvez aussi cliquer sur « Rechercher des mises à jour » en bas de sa
-fenêtre.
+fenêtre. Tant que la fenêtre est ouverte, Tacet est aussi visible dans le Dock et dans Cmd+Tab
+(un clic sur son icône la rouvre).
 
 ## Problème ?
 
@@ -72,25 +79,30 @@ Latest version: **[Releases › Latest](https://github.com/Daishuru/tacet-releas
 
 | System | File |
 |---|---|
-| macOS Apple Silicon (M1 and later) | `Tacet_x.y.z_aarch64.dmg` |
-| macOS Intel | `Tacet_x.y.z_x64.dmg` |
+| macOS Apple Silicon (M1 and later) | `Tacet_x.y.z_aarch64.pkg` (recommended) or `Tacet_x.y.z_aarch64.dmg` |
+| macOS Intel | `Tacet_x.y.z_x64.pkg` (recommended) or `Tacet_x.y.z_x64.dmg` |
 | Windows 10 / 11 | `Tacet_x.y.z_x64-setup.exe` |
 
 ## Requirements
 
 - **DaVinci Resolve Studio** (external scripting is not available in the free edition).
 - In Resolve: *Preferences › System › General › External scripting using* → **Local**.
+- **macOS 12** minimum; **macOS 14.2 or later** for YouTube and browsers.
 
 ## Install on macOS
 
-1. Open the `.dmg` and drag Tacet into **Applications**.
-2. On first launch macOS shows a warning: the app is not yet notarized by Apple. Go to
-   *System Settings › Privacy & Security*, scroll to the bottom and click **Open Anyway**
-   (or right-click Tacet › Open › Open).
-3. Tacet lives in the **menu bar** (not in the Dock). Its “Getting started” card walks you
-   through the two permissions:
+1. Open the `.pkg`.
+2. macOS blocks it (“Apple could not verify…”): go to *System Settings › Privacy & Security*,
+   scroll to the bottom, click **Open Anyway**, then run the `.pkg` again.
+3. **Continue › Install**: Tacet is copied into Applications and launches on its own.
+4. Tacet appears in the **menu bar**. Its “Getting started” card walks you through the two
+   permissions:
    - **Automation › Spotify**: asked the first time playback starts with Spotify open.
    - **Accessibility**: for YouTube and everything that is not Spotify / Apple Music.
+
+**With the `.dmg`**: open it and drag Tacet into **Applications**. On first launch, same
+Gatekeeper step: *System Settings › Privacy & Security*, scroll to the bottom, **Open Anyway**
+(or right-click Tacet › Open › Open).
 
 ## Install on Windows
 
@@ -101,7 +113,8 @@ Latest version: **[Releases › Latest](https://github.com/Daishuru/tacet-releas
 ## Updates
 
 Tacet checks for new versions at launch and every 6 hours, and offers to install them in one
-click. You can also click “Updates” at the bottom of its window.
+click. You can also click “Updates” at the bottom of its window. While the window is open, Tacet is also in the Dock and in Cmd+Tab (click its icon to
+reopen it).
 
 ## Trouble?
 
