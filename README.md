@@ -52,3 +52,58 @@ fenêtre.
 
 Le journal se trouve dans `~/Library/Application Support/Tacet/tacet.log` (macOS) ou
 `%APPDATA%\Tacet\tacet.log` (Windows), un lien « Journal » en bas de la fenêtre l'ouvre.
+
+---
+
+# Tacet — downloads (English)
+
+**Music goes quiet while DaVinci Resolve plays.**
+
+Tacet pauses Spotify, Apple Music, YouTube and other players (or lowers their volume) as soon as
+the DaVinci Resolve timeline starts playing, and resumes them when it stops. Calls (Discord,
+Teams, Zoom…) are never touched.
+
+This repository only holds published versions. Installed apps also read `latest.json` here to
+update themselves.
+
+## Download
+
+Latest version: **[Releases › Latest](https://github.com/Daishuru/tacet-releases/releases/latest)**
+
+| System | File |
+|---|---|
+| macOS Apple Silicon (M1 and later) | `Tacet_x.y.z_aarch64.dmg` |
+| macOS Intel | `Tacet_x.y.z_x64.dmg` |
+| Windows 10 / 11 | `Tacet_x.y.z_x64-setup.exe` |
+
+## Requirements
+
+- **DaVinci Resolve Studio** (external scripting is not available in the free edition).
+- In Resolve: *Preferences › System › General › External scripting using* → **Local**.
+
+## Install on macOS
+
+1. Open the `.dmg` and drag Tacet into **Applications**.
+2. On first launch macOS shows a warning: the app is not yet notarized by Apple. Go to
+   *System Settings › Privacy & Security*, scroll to the bottom and click **Open Anyway**
+   (or right-click Tacet › Open › Open).
+3. Tacet lives in the **menu bar** (not in the Dock). Its “Getting started” card walks you
+   through the two permissions:
+   - **Automation › Spotify**: asked the first time playback starts with Spotify open.
+   - **Accessibility**: for YouTube and everything that is not Spotify / Apple Music.
+
+## Install on Windows
+
+1. Run `Tacet_x.y.z_x64-setup.exe`. If SmartScreen appears: *More info* › *Run anyway*.
+2. Tacet appears in the notification area (next to the clock). No permission is needed:
+   Windows exposes media players directly.
+
+## Updates
+
+Tacet checks for new versions at launch and every 6 hours, and offers to install them in one
+click. You can also click “Updates” at the bottom of its window.
+
+## Trouble?
+
+The log lives in `~/Library/Application Support/Tacet/tacet.log` (macOS) or
+`%APPDATA%\Tacet\tacet.log` (Windows); the “Log” link at the bottom of the window opens it.
